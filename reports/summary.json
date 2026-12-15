@@ -1,0 +1,9 @@
+{
+  "shots_total": 1453,
+  "non_penalty_shots": 1430,
+  "np_goals": 152,
+  "penalties": 23,
+  "penalty_conversion": 0.739,
+  "best_model": "Logistic regression (all features)",
+  "matches": 64
+}

@@ -1,0 +1,23 @@
+player,team,shots,goals,xG,goals_minus_xG,xG_per_shot
+Kylian Mbappé Lottin,France,29,6,3.44,2.56,0.12
+Julián Álvarez,Argentina,11,4,2.22,1.78,0.2
+Olivier Giroud,France,17,4,2.56,1.44,0.15
+Marcus Rashford,England,11,3,1.57,1.43,0.14
+Andrej Kramarić,Croatia,10,2,1.02,0.98,0.1
+Lionel Andrés Messi Cuccittini,Argentina,27,3,2.12,0.88,0.08
+Luis Gerardo Chávez Magallón,Mexico,10,1,0.12,0.88,0.01
+Youssef En-Nesyri,Morocco,11,2,1.24,0.76,0.11
+Hakim Ziyech,Morocco,10,1,0.42,0.58,0.04
+Marco Asensio Willemsen,Spain,10,1,0.6,0.4,0.06
+João Félix Sequeira,Portugal,11,1,0.84,0.16,0.08
+Serge Gnabry,Germany,12,1,0.99,0.01,0.08
+Daniel Olmo Carvajal,Spain,12,1,1.03,-0.03,0.09
+Aleksandar Mitrović,Serbia,10,2,2.04,-0.04,0.2
+Memphis Depay,Netherlands,10,1,1.07,-0.07,0.11
+Harry Kane,England,10,1,1.08,-0.08,0.11
+Ivan Perišić,Croatia,16,1,1.11,-0.11,0.07
+Neymar da Silva Santos Junior,Brazil,11,1,1.8,-0.8,0.16
+Robert Lewandowski,Poland,10,1,2.08,-1.08,0.21
+Cristiano Ronaldo dos Santos Aveiro,Portugal,10,0,1.23,-1.23,0.12
+Jamal Musiala,Germany,11,0,1.45,-1.45,0.13
+Lautaro Javier Martínez,Argentina,14,0,2.15,-2.15,0.15

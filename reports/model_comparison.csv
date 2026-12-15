@@ -1,0 +1,5 @@
+,ROC AUC,Log loss,Brier score
+Baseline logistic (distance + angle),0.7483,0.3003,0.0867
+Logistic regression (all features),0.7835,0.2869,0.0821
+Gradient boosting (all features),0.7407,0.3121,0.0864
+StatsBomb xG (industry benchmark),0.8148,0.2665,0.0762

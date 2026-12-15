@@ -1,0 +1,14 @@
+,log_loss_increase
+distance,0.13143
+gk_off_line,0.02178
+gk_distance,0.01475
+angle,0.0108
+defenders_in_cone,0.00724
+body_part,0.00658
+play_pattern,0.00587
+open_goal,0.00512
+technique,0.00449
+shot_type,0.0025
+first_time,0.0011
+under_pressure,0.00059
+one_on_one,6e-05
